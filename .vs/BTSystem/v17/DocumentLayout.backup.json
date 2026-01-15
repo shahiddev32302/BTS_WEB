@@ -1,0 +1,246 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sc\\source\\repos\\BTSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\views\\driver\\drivermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\views\\driver\\drivermanagement.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\views\\busmanagement\\point.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\views\\busmanagement\\point.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\controllers\\busmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\controllers\\busmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\controllers\\drivercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|c:\\users\\sc\\source\\repos\\btsystem\\btsystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E5BB7C8A-4E6C-44D4-99CC-3CAC209FC4C5}|BTSystem\\BTSystem.csproj|solutionrelative:btsystem\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:421934398:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:509685457:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:179513989:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1515366760:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DriverManagement.cshtml",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\Driver\\DriverManagement.cshtml",
+              "RelativeDocumentMoniker": "BTSystem\\Views\\Driver\\DriverManagement.cshtml",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\Driver\\DriverManagement.cshtml",
+              "RelativeToolTip": "BTSystem\\Views\\Driver\\DriverManagement.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T11:24:40.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DriverController.cs",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Controllers\\DriverController.cs",
+              "RelativeDocumentMoniker": "BTSystem\\Controllers\\DriverController.cs",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Controllers\\DriverController.cs",
+              "RelativeToolTip": "BTSystem\\Controllers\\DriverController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:20:47.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Point.cshtml",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\BusManagement\\Point.cshtml",
+              "RelativeDocumentMoniker": "BTSystem\\Views\\BusManagement\\Point.cshtml",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\BusManagement\\Point.cshtml",
+              "RelativeToolTip": "BTSystem\\Views\\BusManagement\\Point.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T11:13:27.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BusManagement.cs",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Controllers\\BusManagement.cs",
+              "RelativeDocumentMoniker": "BTSystem\\Controllers\\BusManagement.cs",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Controllers\\BusManagement.cs",
+              "RelativeToolTip": "BTSystem\\Controllers\\BusManagement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T11:12:20.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Program.cs",
+              "RelativeDocumentMoniker": "BTSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Program.cs",
+              "RelativeToolTip": "BTSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:19:14.922Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "BTSystem\\Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "BTSystem\\Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T10:13:55.247Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "BTSystem\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "BTSystem\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-07T10:11:56.733Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BTSystem\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BTSystem\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T09:40:32.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "BTSystem\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "BTSystem\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T09:40:24.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BTSystem\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\sc\\source\\repos\\BTSystem\\BTSystem\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "BTSystem\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-07T09:40:15.705Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
